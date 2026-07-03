@@ -1,0 +1,6 @@
+{
+  "name": "Video AI & Downloader",
+  "description": "An all-in-one suite featuring an AI Video Maker, a multi-format Video Converter, and an integrated Video Downloader with URL search and tutorial tips.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
